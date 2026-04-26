@@ -8,7 +8,7 @@ Markdown + draw.io + git + VS Codeでドキュメント作成が捗る！
 
 
 
-``` wavedrom
+```wavedrom
 { "signal": [
   { "name": "CLK",  "wave": "P......." },
   { "name": "CS_N", "wave": "1.0....1" },
